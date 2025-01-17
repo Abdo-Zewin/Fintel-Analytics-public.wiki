@@ -10,7 +10,7 @@
 <img width="499" alt="image" src="https://github.com/user-attachments/assets/946fb24f-b56d-4cb2-ae21-80e9c8091193" />
 
 
-## Step 2
+## Step 2:
 
 * Create a table in your data warehouse to store the fx data either using DDL or your cloud warehouse’s UI. If you’re using BigQuery you can do so by going to BigQuery > Studio > select the 3 dots next to your dataset and click on “create table”
 * Name your table "fx_currencies" or something similar
@@ -24,7 +24,7 @@
 ![Screenshot 2025-01-17 140601](https://github.com/user-attachments/assets/cdca1e98-2724-444d-a04f-564249348045)
 
 
-Step 3
+## Step 3:
 
 * Back to the google sheet, go to Extensions > App Script
 * Copy paste the code [here](https://github.com/Abdo-Zewin/Fintel-Analytics-public/blob/main/export_to_bigquery.js) into the script UI
@@ -33,7 +33,7 @@ Step 3
 * * Search for “BigQuery” and add it to your services
 * Run the script and ensure it is successful
 
-Step 4
+## Step 4:
 
 * While on the App script window, go to the triggers section on the left of the screen
 * Click on “Add Trigger”
@@ -42,7 +42,7 @@ Step 4
 * * Choose how often you want the script to run and push data to your BigQuery table. You should not choose a high frequency of runs unless you really need it.
 * * * _****Keep in mind, Google’s limitation on API calls and your cloud storage costs****_
 
-Step 5 
+## Step 5:
 
 * Go back to your BigQuery table and query it to make sure data is correctly populating
 * Integrate your new FX data into your existing data models
