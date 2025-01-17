@@ -5,7 +5,7 @@
 * Create a google sheet with a tab called “currencies” or something similar
 * All you need are 3 columns; “currency_from”, “currency_to”, “value”
 * Fill in the first 2 columns with the currency pairs you need, ex. “USD”, “EUR”
-* In the value column, use google sheet’s GOOGLEFINANCE function to retrieve the current exchange rate EX `GOOGLEFINANCE("currency:"&CONCAT(A2,B2)))` where A2 is “USD” and B2 is “EUR”
+* In the value column, use google sheet’s GOOGLEFINANCE function to retrieve the current exchange rate, ex. `GOOGLEFINANCE("currency:"&CONCAT(A2,B2)))` where A2 is “USD” and B2 is “EUR”
 
 <img width="499" alt="image" src="https://github.com/user-attachments/assets/946fb24f-b56d-4cb2-ae21-80e9c8091193" />
 
